@@ -8,7 +8,7 @@
 * fix bug with **validateOnSubmit:**
 
 ###v1.5
-* fix bug with validation file type
+* fix bug with validation file
 * add new methods **.out()** and **.in()**
 
 ###v1.4
